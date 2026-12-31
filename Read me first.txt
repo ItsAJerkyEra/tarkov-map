@@ -1,0 +1,14 @@
+Tarkov Map
+
+1. Right-click the zip, choose Extract All, and open the new folder. It does not work from inside the zip.
+2. Double-click "Tarkov Map". If Windows shows "Windows protected your PC", that is because the file is not signed: More info, Run anyway.
+3. Keep all the files together. For an icon on the desktop, right-click "Tarkov Map" and make a shortcut.
+
+What it reads: Tarkov's log files (to see your tasks) and the names of your Tarkov screenshots (to see where you are). It does not touch the running game. No bans for this are known to us, but Battlestate has not said it is allowed. Safe mode in Settings turns both off.
+Screenshots you take while the app is open are deleted when you close it. You can turn that off under My position.
+
+Press your Tarkov screenshot key in a raid and the route through your tasks appears.
+
+When a new version is out, the app asks if you want to update. Your progress stays.
+
+3D maps by re3mr, floor plans by Shebuka and the-hideout, CC BY-NC-SA 4.0. Positions from tarkov.dev. Free, not for sale.
